@@ -22,6 +22,8 @@
 
 YouTube Transcript MCP gives your AI assistant the text of any public video. Paste a YouTube video, a Short, a channel or a playlist, a TikTok, a reel or a Douyin link: your assistant gets the full transcript with timestamps and chapters, and speech-to-text fills in when a video has no captions. It can then summarise, quote, translate or search the text.
 
+![Claude Code reads a YouTube transcript through YouTube Transcript MCP and summarises the talk with timestamps](assets/demo.gif)
+
 ## Set up with your AI agent
 
 Paste this repository's URL into Claude Code, Codex, Cursor or another agent and ask it to set up YouTube Transcript MCP. The steps below are written so your agent can follow them.
