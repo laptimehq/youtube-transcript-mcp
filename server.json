@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.laptimehq/youtube-transcript-mcp",
+  "title": "YouTube Transcript MCP",
+  "description": "YouTube, TikTok, Instagram reel and Douyin transcripts for AI assistants, with speech-to-text.",
+  "repository": {
+    "url": "https://github.com/laptimehq/youtube-transcript-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,laptime/youtube-transcript-scraper,laptime/video-transcript-scraper,laptime/tiktok-transcript-scraper,laptime/instagram-reels-transcript-scraper,laptime/douyin-transcript-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional when your client supports Apify OAuth sign-in. Otherwise 'Bearer <APIFY_TOKEN>'.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

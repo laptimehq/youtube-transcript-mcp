@@ -1,0 +1,35 @@
+{
+  "name": "youtube-transcript-mcp",
+  "owner": {
+    "name": "Laptime",
+    "url": "https://github.com/laptimehq"
+  },
+  "metadata": {
+    "description": "YouTube Transcript MCP tools and skill for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "transcripts",
+      "source": "./",
+      "description": "YouTube transcript MCP server and API for Claude, ChatGPT, Cursor and VS Code: YouTube, Shorts, channels, playlists, TikTok, Instagram reels, Facebook, X and Douyin. Speech-to-text when there are no captions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Laptime"
+      },
+      "homepage": "https://github.com/laptimehq/youtube-transcript-mcp",
+      "license": "MIT",
+      "keywords": [
+        "video",
+        "mcp",
+        "apify",
+        "youtube",
+        "youtube-transcript",
+        "youtube-transcript-api",
+        "transcripts",
+        "subtitles",
+        "tiktok"
+      ],
+      "category": "data"
+    }
+  ]
+}

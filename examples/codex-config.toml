@@ -1,0 +1,2 @@
+[mcp_servers.transcripts]
+url = "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,laptime/youtube-transcript-scraper,laptime/video-transcript-scraper,laptime/tiktok-transcript-scraper,laptime/instagram-reels-transcript-scraper,laptime/douyin-transcript-scraper"

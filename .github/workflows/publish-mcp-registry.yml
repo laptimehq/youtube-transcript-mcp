@@ -1,0 +1,29 @@
+name: Publish to MCP Registry
+
+# Runs when a GitHub release is published (or by hand). Pushes never publish.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write  # GitHub OIDC login to the registry, no stored token
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check repository consistency
+        run: python3 scripts/check_repo.py
+      - name: Set version from the release tag
+        if: github.event_name == 'release'
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          jq --arg v "$VERSION" '.version = $v' server.json > server.tmp && mv server.tmp server.json
+      - name: Publish
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
